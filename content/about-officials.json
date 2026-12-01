@@ -64,9 +64,9 @@
       "email": ""
     },
     {
-      "photo": "../images/fr_michael_ohanete.jpg",
+      "photo": "/images/uploads/fr_cletus_okoye.jpg",
       "role": "Cathedral Administrator",
-      "name": "Very Rev. Fr. Michael Ohanete",
+      "name": "Very Rev. Fr. Cletus Okoye",
       "parish": "St. Mary's Pro-Cathedral Parish, Okigwe",
       "phone": "08060077261",
       "email": ""
@@ -90,13 +90,13 @@
   ],
   "deans": [
     {
-      "photo": "../images/fr_michael_ohanete_ii.jpg",
-      "deanery": "Okigwe",
+      "photo": "/images/uploads/fr_michael_ohanete.jpg",
+      "deanery": "Umunneochi",
       "name": "Rev. Fr. Michael Ohanete"
     },
     {
       "photo": "../images/msgr_jememiah_ofoegbu.jpg",
-      "deanery": "Ehime East",
+      "deanery": "Uturu",
       "name": "Msgr. Jeremiah Ofoegbu"
     },
     {
@@ -115,9 +115,9 @@
       "name": "Rev. Fr. JudeKingsley Maduka"
     },
     {
-      "photo": "../images/fr_michael_okafor.jpg",
+      "photo": "/images/uploads/fr_cyril_agodi.jpg",
       "deanery": "Obowo West",
-      "name": "Rev. Fr. Michael Okafor"
+      "name": "Rev. Fr. Cyril Agodi"
     },
     {
       "photo": "../images/fr_kelvin_ohalete.jpg",
@@ -125,9 +125,9 @@
       "name": "Rev. Fr. Kelvin Ohalete"
     },
     {
-      "photo": "../images/fr_cyril_agodi.jpg",
-      "deanery": "Uturu",
-      "name": "Rev. Fr. Cyril Agodi"
+      "photo": "",
+      "deanery": "Ehime East",
+      "name": "Rev. Fr. Joseph Duru"
     },
     {
       "photo": "../images/fr_michael_nwosu.jpg",
@@ -136,7 +136,7 @@
     },
     {
       "photo": "../images/fr_cletus_okoye.jpg",
-      "deanery": "Umunneochi",
+      "deanery": "Okigwe",
       "name": "Rev. Fr. Cletus Okoye"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "photo": "../images/fr_john_ifebigbo.jpg",
-      "deanery": "Ehime West",
+      "deanery": "Ehime East",
       "name": "Rev. Fr. John Ifebigbo"
     }
   ]
