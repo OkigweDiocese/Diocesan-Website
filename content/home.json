@@ -1,10 +1,6 @@
 {
-  "tickerAnnouncements": [
-    "Second Diocesan Theological Conference for the year 2026 will be on Thursday, October 15, 2026",
-    "One Year Anniversary Mass of the Death of Frs. Vincent Ogu and Felix Ikpatusi: Thursday, August 20, 2026",
-    "Okigwe Diocesan Plenary Meeting: Wednesday, September 23, 2026"
-  ],
-  "bishopPortraitImage": "images/DSC_7056.jpg",
+  "heroTitleLine1": "Welcome to the",
+  "heroTitleEmphasis": "Catholic Diocese of Okigwe",
   "heroActions": [
     {
       "label": "Find a Parish",
@@ -19,16 +15,20 @@
       "link": "pages/contact.html"
     }
   ],
-  "aboutSubtitle": "Rooted in faith, guided by tradition, and called to serve.",
-  "aboutHeadingMain": "About the Diocese",
-  "aboutHeadingEmphasis": "of Okigwe",
+  "tickerAnnouncements": [
+    "Catholic Men Organization Day: Saturday, December 05, 2026 @ Immaculate Conception Cathedral,Okigwe",
+    "Funeral of Nneoma Philomena Alajemba, mother to  Rev. Fr. Stanley Alajemba @ St. Paul's Catholic Parish Nunya: Wednesday, December 16, 2026",
+    "Funeral of Ezinne Victoria Nwankwo, mother to  Rev. Fr. Magnus Nwankwo @ Good Shepherd Catholic Parish Ihube: Thursday, December 17, 2026"
+  ],
+  "bishopPortraitImage": "images/DSC_7056.jpg",
   "bishopMessageQuote": [
     "\"Welcome to the official website of the Catholic Diocese of Okigwe.",
     "We are a community of faith united in the mission of proclaiming the Gospel and serving God’s people in love. Through this platform, we hope to keep you connected with the spiritual, pastoral, and developmental life of the Diocese.\""
   ],
-  "contactSubtitle": "We would love to hear from you. Reach out to us through any channel below.",
-  "heroTitleEmphasis": "Catholic Diocese of Okigwe",
+  "aboutHeadingMain": "About the Diocese",
+  "aboutHeadingEmphasis": "of Okigwe",
+  "aboutSubtitle": "Rooted in faith, guided by tradition, and called to serve.",
   "contactHeadingMain": "Contact",
   "contactHeadingEmphasis": "the Diocese",
-  "heroTitleLine1": "Welcome to the"
+  "contactSubtitle": "We would love to hear from you. Reach out to us through any channel below."
 }
