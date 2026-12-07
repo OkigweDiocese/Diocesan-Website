@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        var stored = localStorage.getItem("theme");
+        var theme =
+          stored ||
+          (window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Current development projects of the Catholic Diocese of Okigwe. See the progress of each project in photos and give toward its completion."
+    />
+    <meta property="og:title" content="Current Diocesan Projects — Catholic Diocese of Okigwe" />
+    <meta
+      property="og:description"
+      content="The Official website of the Catholic Diocese of Okigwe"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://catholicdioceseofokigwe.org" />
+    <meta
+      property="og:image"
+      content="https://catholicdioceseofokigwe.org/images/Cathedral%20symbol.jpg"
+    />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <title>Current Diocesan Projects — Catholic Diocese of Okigwe</title>
+  </head>
+  <body data-cms-pages="global,projects">
+    <header class="site-header" id="site-header">
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container navbar__inner">
+          <!-- Logo + Diocese Name -->
+          <a
+            href="../index.html"
+            class="navbar__brand"
+            aria-label="Catholic Diocese of Okigwe Homepage"
+          >
+            <!-- TODO: Replace with actual diocesan logo image -->
+            <div class="navbar__logo" aria-hidden="true">
+              <img
+                data-cms-bind
+                data-cms-attr-src="global.logoImage"
+                data-cms-prefix-src="../"
+                src="../images/logo-transperent.png"
+                width="200"
+                height="208"
+                alt=""
+              />
+            </div>
+            <div class="navbar__title">
+              <span class="navbar__title--main">CATHOLIC DIOCESE</span>
+              <span class="navbar__title--sub">of Okigwe</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <ul class="navbar__links" id="navbar-links" role="list">
+            <li><a href="../index.html" class="nav-link">Home</a></li>
+            <li class="nav-link dropdown">
+              <a href="#" class="dropbtn">About</a>
+              <div class="dropdown-content">
+                <a href="about_history.html" class="nav-link">History</a>
+                <a href="about_statistics.html" class="nav-link">Statistics</a>
+                <a href="about_officials.html" class="nav-link">Officials</a>
+              </div>
+            </li>
+            <li><a href="bishop.html" class="nav-link">Our Bishop</a></li>
+            <li><a href="priests.html" class="nav-link">Priests</a></li>
+            <li><a href="parishes.html" class="nav-link">Parishes</a></li>
+            <li class="nav-link dropdown">
+              <a href="#" class="dropbtn">Institutions</a>
+              <div class="dropdown-content">
+                <a href="ins_seminaries.html" class="nav-link">Seminaries</a>
+                <a href="ins_sec_schools.html" class="nav-link">Sec. Schools</a>
+                <a href="ins_returned_schools.html" class="nav-link"
+                  >Returned Schools</a
+                >
+                <a href="ins_hospital.html" class="nav-link">Hospitals</a>
+                <a href="ins_press.html" class="nav-link">Press</a>
+              </div>
+            </li>
+            <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+            <li class="nav-link dropdown">
+              <a href="#" class="dropbtn">Archives</a>
+              <div class="dropdown-content">
+                <!-- <a href="#" class="nav-link">History</a>
+                <a href="#" class="nav-link">Bishops</a> -->
+                <a href="ar_functionaries.html" class="nav-link"
+                  >Functionaries</a
+                >
+                <a href="ar_priests.html" class="nav-link">Priests</a>
+              </div>
+            </li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+
+          <!-- Mobile Hamburger Toggle -->
+          <!-- Dark Mode Toggle -->
+          <button
+            class="theme-toggle"
+            id="theme-toggle-btn"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+          >
+            <svg
+              class="theme-toggle__icon theme-toggle__icon--sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg
+              class="theme-toggle__icon theme-toggle__icon--moon"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            class="navbar__hamburger"
+            id="hamburger-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navbar-links"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- PAGE HERO -->
+      <section class="page-hero" aria-label="Projects page hero">
+        <div class="container page-hero__inner">
+          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a> <span aria-hidden="true">›</span>
+            <span>Projects</span>
+          </nav>
+          <h1 class="page-hero__title"><span data-cms-bind data-cms-text="projects.heroTitleMain">Current Diocesan</span> <em data-cms-bind data-cms-text="projects.heroTitleEmphasis">Projects</em></h1>
+          <p class="page-hero__subtitle" data-cms-bind data-cms-text="projects.heroSubtitle">
+            Major works underway across the Diocese of Okigwe, and how you can
+            help bring them to completion.
+          </p>
+        </div>
+      </section>
+
+      <!-- INTRODUCTION -->
+      <section class="section section--tight" aria-labelledby="projects-intro-heading">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div class="section-label">Building Together</div>
+            <h2 class="section-title" id="projects-intro-heading">
+              Current Diocesan <em>Projects</em>
+            </h2>
+            <p class="section-subtitle" data-cms-bind data-cms-text="projects.introText">
+              The Diocese is building and renovating churches, schools and
+              pastoral centres across its parishes. Below are four current
+              projects. Browse the photos to see the stages of the work, and
+              give toward the completion of any project you wish to support.
+            </p>
+          </div>
+
+          <!-- PROJECT LIST — one card per project, filled from content/projects.json -->
+          <div class="project-list" data-cms-repeat="projects.items">
+            <article class="project-card reveal-up" data-cms-item>
+              <div class="project-card__media">
+                <div class="project-carousel" aria-roledescription="carousel" aria-label="Photos of the work">
+                  <div class="project-carousel__viewport">
+                    <div class="project-carousel__track" data-cms-repeat="photos">
+                      <figure class="project-carousel__slide" data-cms-item>
+                        <div class="project-carousel__frame">
+                          <div class="img-placeholder"><span>Photo coming soon</span></div>
+                          <img
+                            alt=""
+                            loading="lazy"
+                            data-cms-fbind
+                            data-cms-field-attr-src="image"
+                          />
+                          <figcaption class="project-carousel__caption" data-cms-fbind data-cms-field="caption">Stage 1 — photo to be added</figcaption>
+                        </div>
+                      </figure>
+                    </div>
+                  </div>
+                  <button class="project-carousel__btn project-carousel__btn--prev" type="button" aria-label="Previous photo">‹</button>
+                  <button class="project-carousel__btn project-carousel__btn--next" type="button" aria-label="Next photo">›</button>
+                  <div class="project-carousel__dots" aria-hidden="false"></div>
+                </div>
+              </div>
+
+              <div class="project-card__body">
+                <p class="project-card__status" data-cms-fbind data-cms-field="status">Ongoing</p>
+                <h3 class="project-card__name" data-cms-fbind data-cms-field="name">Immaculate Conception Cathedral, Okigwe</h3>
+                <p class="project-card__location">
+                  <span aria-hidden="true">📍</span>
+                  <span data-cms-fbind data-cms-field="location">Okigwe LGA, Imo State</span>
+                </p>
+                <p class="project-card__desc" data-cms-fbind data-cms-field="description">
+                  Immaculate Conception Cathedral, Okigwe is the Mother Church of our diocese.
+                </p>
+
+                <dl class="project-card__facts">
+                  <div class="project-card__fact project-card__fact--wide">
+                    <dt>Address</dt>
+                    <dd data-cms-fbind data-cms-field="address">To be confirmed</dd>
+                  </div>
+                  <div class="project-card__fact">
+                    <dt>Started</dt>
+                    <dd data-cms-fbind data-cms-field="startDate">To be confirmed</dd>
+                  </div>
+                  <div class="project-card__fact">
+                    <dt>Target</dt>
+                    <dd data-cms-fbind data-cms-field="targetAmount">To be confirmed</dd>
+                  </div>
+                  <div class="project-card__fact">
+                    <dt>Project contact</dt>
+                    <dd data-cms-fbind data-cms-field="contactPerson">Diocesan Secretariat</dd>
+                  </div>
+                </dl>
+
+                <div class="project-card__cta">
+                  <a
+                    class="btn btn--primary"
+                    href="contact.html"
+                    data-cms-fbind
+                    data-cms-field-attr-href="donationLink"
+                  >Donate to this project</a>
+                  <p class="project-card__call">
+                    Or call
+                    <a
+                      href="tel:0701 830 0718"
+                      data-cms-fbind
+                      data-cms-field="contactPhone"
+                      data-cms-field-attr-href="contactPhone"
+                      data-cms-field-prefix-href="tel:"
+                    >0701 830 0718</a>
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DONATION CALL TO ACTION -->
+      <section class="section section--cream" aria-labelledby="projects-cta-heading">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div class="section-label">Support the Work</div>
+            <h2 class="section-title" id="projects-cta-heading" data-cms-bind data-cms-text="projects.ctaTitle">
+              Help us complete these <em>projects</em>
+            </h2>
+            <p class="section-subtitle" data-cms-bind data-cms-text="projects.ctaText">
+              Every donation, whatever the size, brings a project closer to
+              completion. Contact the Diocesan Secretariat to give, or call us
+              for details.
+            </p>
+          </div>
+          <div class="section-cta reveal-up">
+            <a href="contact.html" class="btn btn--primary">Contact the Diocese</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer__inner">
+        <!-- Footer Brand -->
+        <div class="footer__brand">
+          <!-- TODO: Replace with actual diocesan logo (light/white version) -->
+          <div class="navbar__logo footer__logo" aria-hidden="true">
+            <img
+              data-cms-bind
+              data-cms-attr-src="global.logoImage"
+              data-cms-prefix-src="../"
+              src="../images/logo-transperent.png"
+              width="200"
+              height="208"
+              alt="Diocesan Logo"
+              loading="lazy"
+            />
+          </div>
+          <h2 class="footer__name">Catholic Diocese<br />of Okigwe</h2>
+          <p class="footer__tagline" data-cms-bind data-cms-text="global.tagline">
+            "Serving God and Humanity<br />Through Faith, Hope &amp; Love"
+          </p>
+          <!-- Social Media Links -->
+          <!-- We only maintain a Facebook page — no YouTube or Instagram
+               accounts exist, so those icons were removed rather than
+               left pointing to the wrong destination. -->
+          <div class="footer__social" aria-label="Diocese social media links">
+            <a
+              href="https://web.facebook.com/profile.php?id=61557403089364"
+              class="social-link"
+              aria-label="Diocese Facebook page"
+              rel="noopener noreferrer"
+              data-cms-bind
+              data-cms-attr-href="global.facebookUrl"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                width="20"
+                height="20"
+              >
+                <path
+                  d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="footer__links" aria-label="Footer navigation">
+          <h3 class="footer__links-title">Quick Links</h3>
+          <ul role="list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about_history.html">About the Diocese</a></li>
+            <li><a href="bishop.html">Our Bishop</a></li>
+            <li><a href="priests.html">Priests</a></li>
+            <li><a href="about_officials.html">Officials</a></li>
+            <li><a href="parishes.html">Parish Directory</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact Info -->
+        <address class="footer__address">
+          <h3 class="footer__links-title">Contact</h3>
+          <p data-cms-bind data-cms-text="global.address">
+            Diocesan Catholic Secretariat, <br />Villa Lourdes, Box 99 Okigwe,
+            <br />Imo State, <br />
+            Nigeria
+          </p>
+          <p>
+            <a
+              href="tel:+2347018300718"
+              data-cms-bind
+              data-cms-text="global.phone"
+              data-cms-format="phoneDisplay"
+              data-cms-attr-href="global.phone"
+              data-cms-prefix-href="tel:"
+              >+234 (0) 701 830 0718</a
+            >
+          </p>
+          <p>
+            <a
+              href="mailto:okigwecathdiocese@yahoo.com"
+              data-cms-bind
+              data-cms-text="global.email"
+              data-cms-attr-href="global.email"
+              data-cms-prefix-href="mailto:"
+              >okigwecathdiocese@yahoo.com</a
+            >
+          </p>
+        </address>
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <p class="footer__copyright">
+            &copy; <span id="footer-year"></span> Catholic Diocese of Okigwe.
+            All rights reserved.
+          </p>
+          <p class="footer__legal"></p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      ↑
+    </button>
+    <script src="../script.js"></script>
+    <script src="../js/cms.js"></script>
+    <script src="../js/projects.js"></script>
+  </body>
+</html>

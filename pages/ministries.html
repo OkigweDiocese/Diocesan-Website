@@ -178,26 +178,38 @@
     <header class="site-header" id="site-header">
       <nav class="navbar" role="navigation" aria-label="Main navigation">
         <div class="container navbar__inner">
-          <a href="../index.html" class="navbar__brand">
+          <!-- Logo + Diocese Name -->
+          <a
+            href="../index.html"
+            class="navbar__brand"
+            aria-label="Catholic Diocese of Okigwe Homepage"
+          >
+            <!-- TODO: Replace with actual diocesan logo image -->
             <div class="navbar__logo" aria-hidden="true">
-              <div class="logo-cross">
-                <span class="cross-v"></span><span class="cross-h"></span>
-              </div>
+              <img
+                data-cms-bind
+                data-cms-attr-src="global.logoImage"
+                data-cms-prefix-src="../"
+                src="../images/logo-transperent.png"
+                width="200"
+                height="208"
+                alt=""
+              />
             </div>
             <div class="navbar__title">
               <span class="navbar__title--main">CATHOLIC DIOCESE</span>
               <span class="navbar__title--sub">of Okigwe</span>
             </div>
           </a>
+
+          <!-- Desktop Navigation Links -->
           <ul class="navbar__links" id="navbar-links" role="list">
             <li><a href="../index.html" class="nav-link">Home</a></li>
             <li class="nav-link dropdown">
               <a href="#" class="dropbtn">About</a>
               <div class="dropdown-content">
                 <a href="about_history.html" class="nav-link">History</a>
-                <a href="about_statistics.html" class="nav-link"
-                  >Statistics</a
-                >
+                <a href="about_statistics.html" class="nav-link">Statistics</a>
                 <a href="about_officials.html" class="nav-link">Officials</a>
               </div>
             </li>
@@ -209,22 +221,29 @@
               <div class="dropdown-content">
                 <a href="ins_seminaries.html" class="nav-link">Seminaries</a>
                 <a href="ins_sec_schools.html" class="nav-link">Sec. Schools</a>
-                <a href="ins_returned_schools.html" class="nav-link">Returned Schools</a>
+                <a href="ins_returned_schools.html" class="nav-link"
+                  >Returned Schools</a
+                >
                 <a href="ins_hospital.html" class="nav-link">Hospitals</a>
                 <a href="ins_press.html" class="nav-link">Press</a>
               </div>
             </li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
             <li class="nav-link dropdown">
               <a href="#" class="dropbtn">Archives</a>
               <div class="dropdown-content">
                 <!-- <a href="#" class="nav-link">History</a>
                 <a href="#" class="nav-link">Bishops</a> -->
-                <a href="ar_functionaries.html" class="nav-link">Functionaries</a>
+                <a href="ar_functionaries.html" class="nav-link"
+                  >Functionaries</a
+                >
                 <a href="ar_priests.html" class="nav-link">Priests</a>
               </div>
             </li>
             <li><a href="contact.html" class="nav-link">Contact</a></li>
           </ul>
+
+          <!-- Mobile Hamburger Toggle -->
           <!-- Dark Mode Toggle -->
           <button
             class="theme-toggle"
@@ -266,13 +285,13 @@
           <button
             class="navbar__hamburger"
             id="hamburger-btn"
-            aria-label="Toggle navigation"
+            aria-label="Toggle navigation menu"
             aria-expanded="false"
             aria-controls="navbar-links"
           >
-            <span class="hamburger-bar"></span
-            ><span class="hamburger-bar"></span
-            ><span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
           </button>
         </div>
       </nav>
@@ -678,36 +697,54 @@
     <!-- FOOTER -->
     <footer class="site-footer" role="contentinfo">
       <div class="container footer__inner">
+        <!-- Footer Brand -->
         <div class="footer__brand">
+          <!-- TODO: Replace with actual diocesan logo (light/white version) -->
           <div class="navbar__logo footer__logo" aria-hidden="true">
-            <div class="logo-cross logo-cross--light">
-              <span class="cross-v"></span><span class="cross-h"></span>
-            </div>
+            <img
+              data-cms-bind
+              data-cms-attr-src="global.logoImage"
+              data-cms-prefix-src="../"
+              src="../images/logo-transperent.png"
+              width="200"
+              height="208"
+              alt="Diocesan Logo"
+              loading="lazy"
+            />
           </div>
           <h2 class="footer__name">Catholic Diocese<br />of Okigwe</h2>
-          <p class="footer__tagline">
+          <p class="footer__tagline" data-cms-bind data-cms-text="global.tagline">
             "Serving God and Humanity<br />Through Faith, Hope &amp; Love"
           </p>
-          <!-- We only maintain a Facebook page — no Twitter, YouTube, or
-               Instagram accounts exist, so those icons were removed
-               rather than left pointing to nowhere (href="#"). -->
-          <div class="footer__social">
+          <!-- Social Media Links -->
+          <!-- We only maintain a Facebook page — no YouTube or Instagram
+               accounts exist, so those icons were removed rather than
+               left pointing to the wrong destination. -->
+          <div class="footer__social" aria-label="Diocese social media links">
             <a
               href="https://web.facebook.com/profile.php?id=61557403089364"
               class="social-link"
               aria-label="Diocese Facebook page"
-              ><svg
+              rel="noopener noreferrer"
+              data-cms-bind
+              data-cms-attr-href="global.facebookUrl"
+            >
+              <svg
                 viewBox="0 0 24 24"
                 fill="currentColor"
+                aria-hidden="true"
                 width="20"
                 height="20"
               >
                 <path
                   d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
-                /></svg
-            ></a>
+                />
+              </svg>
+            </a>
           </div>
         </div>
+
+        <!-- Quick Links -->
         <nav class="footer__links" aria-label="Footer navigation">
           <h3 class="footer__links-title">Quick Links</h3>
           <ul role="list">
@@ -717,43 +754,51 @@
             <li><a href="priests.html">Priests</a></li>
             <li><a href="about_officials.html">Officials</a></li>
             <li><a href="parishes.html">Parish Directory</a></li>
-            <li><a href="news.html">News &amp; Events</a></li>
-            <li><a href="gallery.html">Media Gallery</a></li>
+            <li><a href="projects.html">Projects</a></li>
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </nav>
-        <div class="footer__links">
-          <h3 class="footer__links-title">Ministries</h3>
-          <ul role="list">
-            <li><a href="#caritas">Caritas &amp; Development</a></li>
-            <li><a href="#youth">Youth Ministry</a></li>
-            <li><a href="#cwo">Catholic Women Organisation</a></li>
-            <li><a href="#cmo">Catholic Men Organisation</a></li>
-            <li><a href="#schools">Catholic Schools</a></li>
-            <li><a href="#liturgy">Liturgy &amp; Worship</a></li>
-          </ul>
-        </div>
+
+        <!-- Contact Info -->
         <address class="footer__address">
           <h3 class="footer__links-title">Contact</h3>
-          <p>Bishop's House, Okigwe<br />Imo State, Nigeria</p>
-          <p><a href="tel:+2340000000000">+234 (0) 000 000 0000</a></p>
+          <p data-cms-bind data-cms-text="global.address">
+            Diocesan Catholic Secretariat, <br />Villa Lourdes, Box 99 Okigwe,
+            <br />Imo State, <br />
+            Nigeria
+          </p>
           <p>
-            <a href="mailto:info@dioceseofokigwe.org"
-              >info@dioceseofokigwe.org</a
+            <a
+              href="tel:+2347018300718"
+              data-cms-bind
+              data-cms-text="global.phone"
+              data-cms-format="phoneDisplay"
+              data-cms-attr-href="global.phone"
+              data-cms-prefix-href="tel:"
+              >+234 (0) 701 830 0718</a
+            >
+          </p>
+          <p>
+            <a
+              href="mailto:okigwecathdiocese@yahoo.com"
+              data-cms-bind
+              data-cms-text="global.email"
+              data-cms-attr-href="global.email"
+              data-cms-prefix-href="mailto:"
+              >okigwecathdiocese@yahoo.com</a
             >
           </p>
         </address>
       </div>
+
+      <!-- Footer Bottom Bar -->
       <div class="footer__bottom">
         <div class="container footer__bottom-inner">
           <p class="footer__copyright">
             &copy; <span id="footer-year"></span> Catholic Diocese of Okigwe.
             All rights reserved.
           </p>
-          <p class="footer__legal">
-            <a href="#">Privacy Policy</a> &nbsp;&bull;&nbsp;
-            <a href="#">Terms of Use</a>
-          </p>
+          <p class="footer__legal"></p>
         </div>
       </div>
     </footer>

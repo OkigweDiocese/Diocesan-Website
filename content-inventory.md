@@ -125,6 +125,17 @@ Anything appearing on more than one page. Edited once, in one shared file (propo
 | Info banner (heading + Scripture quote) | EDITABLE | `priestsBannerTitle`, `priestsBannerQuote` | |
 | Priest roll (searchable table) | REPEATING | `priests[].{name, ordination, location}` | **~500+ entries**, currently a hard-coded `PRIESTS` JS array inside a `<script>` tag on this page (search/pagination logic is also inline here). This is the single biggest content-migration job on the site. |
 
+### Current Projects — `pages/projects.html`
+
+| Section / Element | Verdict | Field name | Notes |
+|---|---|---|---|
+| Hero title/subtitle | EDITABLE | `projects.heroTitleMain`, `projects.heroTitleEmphasis`, `projects.heroSubtitle` | Title split into two fields to preserve the italic on "Projects". |
+| Introduction paragraph | EDITABLE | `projects.introText` | |
+| Project cards (4) | REPEATING | `projects.items[].{name, status, location, address, description, startDate, targetAmount, contactPerson, contactPhone, donationLink}` | Each card shows its own details and a "Donate to this project" button. Leave `donationLink` blank to send donors to the Contact page. |
+| Photo carousel per project (3–4 photos) | REPEATING | `projects.items[].photos[].{image, caption}` | Captions are the stage shown in each photo, in order. Carousel controls and dots are built automatically (`js/projects.js`). |
+| Donation call-to-action | EDITABLE | `projects.ctaTitle`, `projects.ctaText` | |
+| Navbar and footer | FIXED | — | Identical on every page; "Projects" is in both. |
+
 ### Parish Directory — `pages/parishes.html`
 
 | Section / Element | Verdict | Field name | Notes |

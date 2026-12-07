@@ -1,0 +1,78 @@
+{
+  "heroTitleMain": "Current Diocesan",
+  "heroTitleEmphasis": "Projects",
+  "heroSubtitle": "Major works underway across the Diocese of Okigwe, and how you can help bring them to completion.",
+  "introText": "The Diocese is building and renovating churches, schools and pastoral centres across its parishes. Below are four current projects. Browse the photos to see the stages of the work, and give toward the completion of any project you wish to support.",
+  "items": [
+    {
+      "name": "Immaculate Conception Cathedral, Okigwe",
+      "status": "Ongoing",
+      "location": "Okigwe LGA, Imo State",
+      "address": "To be confirmed",
+      "description": "Immaculate Conception Cathedral, Okigwe is the Mother Church of our diocese. It stands as the spiritual heart of the Diocese, where the faithful gather for the celebration of the Sacred Liturgy, diocesan events, and major ecclesial celebrations. Though still under construction, the Cathedral is a visible testament to the Diocese's faith, unity, and commitment to building a lasting house of God for future generations.",
+      "startDate": "To be confirmed",
+      "targetAmount": "To be confirmed",
+      "contactPerson": "Diocesan Secretariat",
+      "contactPhone": "0701 830 0718",
+      "donationLink": "",
+      "photos": [
+        { "image": "", "caption": "Stage 1 — photo to be added" },
+        { "image": "", "caption": "Stage 2 — photo to be added" },
+        { "image": "", "caption": "Stage 3 — photo to be added" }
+      ]
+    },
+    {
+      "name": "Project two — name to be added",
+      "status": "To be confirmed",
+      "location": "To be confirmed",
+      "address": "To be confirmed",
+      "description": "Details of this project will be added soon.",
+      "startDate": "To be confirmed",
+      "targetAmount": "To be confirmed",
+      "contactPerson": "Diocesan Secretariat",
+      "contactPhone": "0701 830 0718",
+      "donationLink": "",
+      "photos": [
+        { "image": "", "caption": "Stage 1 — photo to be added" },
+        { "image": "", "caption": "Stage 2 — photo to be added" },
+        { "image": "", "caption": "Stage 3 — photo to be added" }
+      ]
+    },
+    {
+      "name": "Project three — name to be added",
+      "status": "To be confirmed",
+      "location": "To be confirmed",
+      "address": "To be confirmed",
+      "description": "Details of this project will be added soon.",
+      "startDate": "To be confirmed",
+      "targetAmount": "To be confirmed",
+      "contactPerson": "Diocesan Secretariat",
+      "contactPhone": "0701 830 0718",
+      "donationLink": "",
+      "photos": [
+        { "image": "", "caption": "Stage 1 — photo to be added" },
+        { "image": "", "caption": "Stage 2 — photo to be added" },
+        { "image": "", "caption": "Stage 3 — photo to be added" }
+      ]
+    },
+    {
+      "name": "Project four — name to be added",
+      "status": "To be confirmed",
+      "location": "To be confirmed",
+      "address": "To be confirmed",
+      "description": "Details of this project will be added soon.",
+      "startDate": "To be confirmed",
+      "targetAmount": "To be confirmed",
+      "contactPerson": "Diocesan Secretariat",
+      "contactPhone": "0701 830 0718",
+      "donationLink": "",
+      "photos": [
+        { "image": "", "caption": "Stage 1 — photo to be added" },
+        { "image": "", "caption": "Stage 2 — photo to be added" },
+        { "image": "", "caption": "Stage 3 — photo to be added" }
+      ]
+    }
+  ],
+  "ctaTitle": "Help us complete these projects",
+  "ctaText": "Every donation, whatever the size, brings a project closer to completion. Contact the Diocesan Secretariat to give, or call us for details."
+}

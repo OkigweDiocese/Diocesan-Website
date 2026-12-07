@@ -495,6 +495,54 @@ collections:
                   hint: "Two or three sentences on the home-page card. Needed only if featured." }
 
   # =========================================================================
+  #  CURRENT PROJECTS PAGE  — content/projects.json
+  # =========================================================================
+  - name: "projects"
+    label: "Current Projects"
+    description: "The Projects page: the page banner, the introduction, the four current projects (each with its photo carousel and details) and the donation call-to-action."
+    files:
+      - name: "projects"
+        label: "Current Projects Page"
+        file: "content/projects.json"
+        fields:
+          - { label: "Page banner — heading (normal text)", name: "heroTitleMain", widget: "string", required: true }
+          - { label: "Page banner — heading (italic part)", name: "heroTitleEmphasis", widget: "string", required: true }
+          - { label: "Page banner — subtitle", name: "heroSubtitle", widget: "text", required: true }
+          - { label: "Introduction — paragraph", name: "introText", widget: "text", required: true }
+          - label: "Current projects"
+            name: "items"
+            label_singular: "Project"
+            widget: "list"
+            required: true
+            summary: "{{fields.name}}"
+            collapsed: true
+            hint: "Four projects are shown on the page. Each one has its own photo carousel."
+            fields:
+              - { label: "Project name", name: "name", widget: "string", required: true }
+              - { label: "Status", name: "status", widget: "string", required: true, hint: "For example: Ongoing, Planned, Nearing completion, Completed." }
+              - { label: "Location", name: "location", widget: "string", required: true, hint: "Town or LGA and state — for example: Okigwe LGA, Imo State." }
+              - { label: "Full address", name: "address", widget: "string", required: true }
+              - { label: "Description", name: "description", widget: "text", required: true, hint: "Two to four sentences about the project and why it matters." }
+              - { label: "Date started", name: "startDate", widget: "string", required: true, hint: "For example: March 2024. Write To be confirmed if not known." }
+              - { label: "Target amount", name: "targetAmount", widget: "string", required: true, hint: "For example: ₦50,000,000." }
+              - { label: "Project contact (person or office)", name: "contactPerson", widget: "string", required: true }
+              - { label: "Project contact telephone", name: "contactPhone", widget: "string", required: true, hint: "Shown on the page and used for the call link. For example: 0701 830 0718." }
+              - { label: "Donation web address (optional)", name: "donationLink", widget: "string", required: false, hint: "Leave blank and the Donate button goes to the Contact page. Only fill in a full web address (starting with https://) for an online giving page." }
+              - label: "Photos of the work"
+                name: "photos"
+                label_singular: "Photo"
+                widget: "list"
+                required: true
+                min: 1
+                max: 6
+                hint: "Three or four photos showing the stages of the work, in order from start to finish. Landscape, at least 1200 × 900 pixels. JPG or PNG, under 400 KB."
+                fields:
+                  - { label: "Photo", name: "image", widget: "image", required: false, hint: "Leave blank to show the 'Photo coming soon' placeholder." }
+                  - { label: "Caption", name: "caption", widget: "string", required: true, hint: "The stage shown, for example: Foundation laid — 2025." }
+          - { label: "Donation call-to-action — heading", name: "ctaTitle", widget: "string", required: true }
+          - { label: "Donation call-to-action — text", name: "ctaText", widget: "text", required: true }
+
+  # =========================================================================
   #  PRIESTS IN ACTIVE MINISTRY  — content/priests.json
   # =========================================================================
   - name: "priests_active"
