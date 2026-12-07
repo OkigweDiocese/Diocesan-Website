@@ -95,11 +95,11 @@ collections:
               hint: "The full link to the Diocese's Facebook page, starting with https://. Leave blank to hide the Facebook links." }
           - { label: "WhatsApp number", name: "whatsappNumber", widget: "string", required: false,
               pattern: ["^[0-9]{10,15}$", "Digits only — country code and number, no spaces, no + sign."],
-              hint: "Digits only, including the country code, no plus sign or spaces — for example 2348133807134." }
+              hint: "Digits only, including the country code, no plus sign or spaces — for example 2347018300718." }
           - { label: "Secretariat postal address", name: "address", widget: "text", required: true,
               hint: "Shown in the footer of every page and on the Contact page. Line breaks are kept." }
           - { label: "Main telephone number", name: "phone", widget: "string", required: true,
-              hint: "The number people can call. Spaces, brackets and a leading + are fine — for example +234 813 380 7134." }
+              hint: "The number people can call. Spaces, brackets and a leading + are fine — for example +234 701 830 0718." }
           - { label: "General enquiries email address", name: "email", widget: "string", required: true,
               pattern: ["^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$", "Please enter a valid email address."],
               hint: "Shown in the footer and on the Contact page." }
@@ -623,6 +623,8 @@ collections:
             fields:
               - { label: "Name", name: "name", widget: "string", required: true }
               - { label: "Location", name: "location", widget: "string", required: true }
+              - { label: "Photo", name: "photo", widget: "image", required: false,
+                  hint: "A photograph of the seminary building. Landscape, at least 1200 × 800 pixels. JPG or PNG, under 400 KB. Leave blank to show the 'Photo Coming Soon' placeholder." }
               - { label: "Description", name: "description", widget: "text", required: true, hint: "One or two sentences about the seminary." }
               - label: "Formation team"
                 name: "staff"

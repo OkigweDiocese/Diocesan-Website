@@ -29,9 +29,9 @@ Anything appearing on more than one page. Edited once, in one shared file (propo
 | Main navigation menu (Home / About ▾ / Our Bishop / Priests / Parishes / Institutions ▾ / Archives ▾ / Contact) | Every page | FIXED | — | Site structure. Not "Secretariat will change this" content — flag separately if you want menu editing later. |
 | Footer "Quick Links" list | Every page | FIXED | — | Mirrors the nav; same reasoning. |
 | Facebook page URL | Footer (every page), Contact page's "Follow the Diocese" card | EDITABLE | `facebookUrl` | Currently `https://web.facebook.com/profile.php?id=61557403089364`, hard-coded ~20 times. |
-| WhatsApp number | Contact page's "Follow the Diocese" card | EDITABLE | `whatsappNumber` | Currently `2348133807134` (wa.me link). Same underlying number as `phone`, different format — decide whether to store once and derive, or store both. |
+| WhatsApp number | Contact page's "Follow the Diocese" card | EDITABLE | `whatsappNumber` | Currently `2347018300718` (wa.me link). Same underlying number as `phone`, different format — decide whether to store once and derive, or store both. |
 | Diocesan Secretariat address | Home (contact section + footer), Contact page (contact card + footer), every other page's footer | EDITABLE | `address` | "Diocesan Catholic Secretariat, Villa Lourdes. Box 99 Okigwe, Imo State, Nigeria." Multi-line — hard-coded in ~20 footers plus 2 contact-info cards. |
-| Phone number | Home (contact section + footer), Contact page (contact card + footer), every footer | EDITABLE | `phone` | `+234 (0) 813 380 7134`. Note: on Contact page the `tel:` link is `+2348133807134` (no space after `+234`) while the *displayed* text elsewhere is `+234 (0) 813 380 7134` — inconsistent formatting to reconcile. |
+| Phone number | Home (contact section + footer), Contact page (contact card + footer), every footer | EDITABLE | `phone` | `+234 (0) 701 830 0718`. Note: on Contact page the `tel:` link is `+2347018300718` (no space after `+234`) while the *displayed* text elsewhere is `+234 (0) 701 830 0718` — inconsistent formatting to reconcile. |
 | General enquiries email | Home (contact section + footer), Contact page (contact card + footer), every footer | EDITABLE | `email` | `okigwecathdiocese@yahoo.com` |
 | Office hours | Home contact section, Contact page | EDITABLE | `officeHours` | "Tuesday & Thursday: 10:00 AM – 2:00 PM" |
 | Google Maps embed URL | Home contact section, Contact page | EDITABLE | `mapEmbedUrl` | Same iframe `src` on both pages. |
@@ -235,6 +235,6 @@ Well-written narrative (6 sections) and an 11-event timeline, but every section 
 2. **Home stats vs. About: Statistics stats** — same underlying numbers, two separately-maintained copies (6 vs. 10 items) today. Merge into one list with a `showOnHome` flag?
 3. **Featured Parishes vs. full Parish Directory** — 4 parishes are duplicated content today. Add a `featured` flag to shared parish records instead?
 4. **Events currently live in `script.js`**, not in any page — highest-priority extraction since it's the most frequently updated content.
-5. **Phone number formatting** is inconsistent (`+234 (0) 813 380 7134` display text vs. `+2348133807134` in `tel:`/`wa.me` links) — store once and format per use, or store both forms?
+5. **Phone number formatting** is inconsistent (`+234 (0) 701 830 0718` display text vs. `+2347018300718` in `tel:`/`wa.me` links) — store once and format per use, or store both forms?
 6. **Broken jump-nav on Archives: Functionaries** (3 of 5 links point to sections that don't exist) — fix before or independently of the CMS work?
 7. **Five orphaned pages** (Ministries, News, Gallery, Archive: Bishops, Archive: History) — bring into the CMS scope now, or leave parked until each is activated in the nav?

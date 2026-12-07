@@ -5,6 +5,7 @@
   "items": [
     {
       "name": "St. Thomas Aquinas Seminary, Ihitte",
+      "photo": "../images/st_thomas_aquinas.jpg",
       "location": "Ihitte Uboma, Imo State",
       "description": "Our junior secondary school where students receive spiritual, academic, and human formation in preparation for a life of service in the Church and the society.",
       "staff": [
@@ -27,6 +28,7 @@
     },
     {
       "name": "St. Peter's Seminary, Okigwe",
+      "photo": "../images/st_peter's_seminary.jpg",
       "location": "Okigwe, Imo State",
       "description": "Our senior secondary school/Minor Seminary where students receive spiritual, academic, and human formation in preparation for a life of service in the Church and the society.",
       "staff": [
@@ -44,6 +46,7 @@
     },
     {
       "name": "St. Charles Borromeo Spiritual Year Seminary",
+      "photo": "../images/st_charles_borromew.jpg",
       "location": "Ehime Mbano, Imo State",
       "description": "Our Spiritual Year Seminary where aspirants to the priesthood receive spiritual, academic, and human formation in preparation for a life of service in the Church.",
       "staff": [
